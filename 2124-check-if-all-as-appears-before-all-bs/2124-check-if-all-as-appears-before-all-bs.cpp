@@ -1,6 +1,12 @@
 class Solution {
 public:
     bool checkString(string s) {
-        return !s.contains("ba");
+        char prev = '-1';
+
+        for(char c : s){
+            if(prev == 'b' && c == 'a') return false;
+            prev = c;
+        }
+        return true;
     }
 };
