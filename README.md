@@ -125,6 +125,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2225-find-players-with-zero-or-one-losses](https://github.com/shyama-odedra/DSA_Practice/tree/main/2225-find-players-with-zero-or-one-losses/) | Medium |
 | [2226-maximum-candies-allocated-to-k-children](https://github.com/shyama-odedra/DSA_Practice/tree/main/2226-maximum-candies-allocated-to-k-children/) | Medium |
 | [2256-minimum-average-difference](https://github.com/shyama-odedra/DSA_Practice/tree/main/2256-minimum-average-difference/) | Medium |
+| [2301-match-substring-after-replacement](https://github.com/shyama-odedra/DSA_Practice/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2553-separate-the-digits-in-an-array](https://github.com/shyama-odedra/DSA_Practice/tree/main/2553-separate-the-digits-in-an-array/) | Easy |
 | [2563-count-the-number-of-fair-pairs](https://github.com/shyama-odedra/DSA_Practice/tree/main/2563-count-the-number-of-fair-pairs/) | Medium |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/shyama-odedra/DSA_Practice/tree/main/2824-count-pairs-whose-sum-is-less-than-target/) | Easy |
@@ -201,6 +202,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2094-finding-3-digit-even-numbers](https://github.com/shyama-odedra/DSA_Practice/tree/main/2094-finding-3-digit-even-numbers/) | Easy |
 | [2225-find-players-with-zero-or-one-losses](https://github.com/shyama-odedra/DSA_Practice/tree/main/2225-find-players-with-zero-or-one-losses/) | Medium |
 | [2283-check-if-number-has-equal-digit-count-and-digit-value](https://github.com/shyama-odedra/DSA_Practice/tree/main/2283-check-if-number-has-equal-digit-count-and-digit-value/) | Easy |
+| [2301-match-substring-after-replacement](https://github.com/shyama-odedra/DSA_Practice/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/shyama-odedra/DSA_Practice/tree/main/2958-length-of-longest-subarray-with-at-most-k-frequency/) | Medium |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/shyama-odedra/DSA_Practice/tree/main/2996-smallest-missing-integer-greater-than-sequential-prefix-sum/) | Easy |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/shyama-odedra/DSA_Practice/tree/main/3016-minimum-number-of-pushes-to-type-word-ii/) | Medium |
@@ -328,6 +330,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2213-longest-substring-of-one-repeating-character](https://github.com/shyama-odedra/DSA_Practice/tree/main/2213-longest-substring-of-one-repeating-character/) | Hard |
 | [2222-number-of-ways-to-select-buildings](https://github.com/shyama-odedra/DSA_Practice/tree/main/2222-number-of-ways-to-select-buildings/) | Medium |
 | [2283-check-if-number-has-equal-digit-count-and-digit-value](https://github.com/shyama-odedra/DSA_Practice/tree/main/2283-check-if-number-has-equal-digit-count-and-digit-value/) | Easy |
+| [2301-match-substring-after-replacement](https://github.com/shyama-odedra/DSA_Practice/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2390-removing-stars-from-a-string](https://github.com/shyama-odedra/DSA_Practice/tree/main/2390-removing-stars-from-a-string/) | Medium |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/shyama-odedra/DSA_Practice/tree/main/2904-shortest-and-lexicographically-smallest-beautiful-string/) | Medium |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/shyama-odedra/DSA_Practice/tree/main/3014-minimum-number-of-pushes-to-type-word-i/) | Easy |
@@ -1141,4 +1144,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/shyama-odedra/DSA_Practice/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
+## String Matching
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2301-match-substring-after-replacement](https://github.com/shyama-odedra/DSA_Practice/tree/main/2301-match-substring-after-replacement/) | Hard |
 <!---LeetCode Topics End-->
