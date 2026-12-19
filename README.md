@@ -151,6 +151,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3501-maximize-active-section-with-trade-ii](https://github.com/shyama-odedra/DSA_Practice/tree/main/3501-maximize-active-section-with-trade-ii/) | Hard |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/shyama-odedra/DSA_Practice/tree/main/3513-number-of-unique-xor-triplets-i/) | Medium |
 | [3514-number-of-unique-xor-triplets-ii](https://github.com/shyama-odedra/DSA_Practice/tree/main/3514-number-of-unique-xor-triplets-ii/) | Medium |
+| [3542-minimum-operations-to-convert-all-elements-to-zero](https://github.com/shyama-odedra/DSA_Practice/tree/main/3542-minimum-operations-to-convert-all-elements-to-zero/) | Medium |
 | [3566-partition-array-into-two-equal-product-subsets](https://github.com/shyama-odedra/DSA_Practice/tree/main/3566-partition-array-into-two-equal-product-subsets/) | Medium |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/shyama-odedra/DSA_Practice/tree/main/3568-minimum-moves-to-clean-the-classroom/) | Medium |
 | [3591-check-if-any-element-has-prime-frequency](https://github.com/shyama-odedra/DSA_Practice/tree/main/3591-check-if-any-element-has-prime-frequency/) | Easy |
@@ -220,6 +221,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3471-find-the-largest-almost-missing-integer](https://github.com/shyama-odedra/DSA_Practice/tree/main/3471-find-the-largest-almost-missing-integer/) | Easy |
 | [3483-unique-3-digit-even-numbers](https://github.com/shyama-odedra/DSA_Practice/tree/main/3483-unique-3-digit-even-numbers/) | Easy |
 | [3518-smallest-palindromic-rearrangement-ii](https://github.com/shyama-odedra/DSA_Practice/tree/main/3518-smallest-palindromic-rearrangement-ii/) | Hard |
+| [3542-minimum-operations-to-convert-all-elements-to-zero](https://github.com/shyama-odedra/DSA_Practice/tree/main/3542-minimum-operations-to-convert-all-elements-to-zero/) | Medium |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/shyama-odedra/DSA_Practice/tree/main/3568-minimum-moves-to-clean-the-classroom/) | Medium |
 | [3591-check-if-any-element-has-prime-frequency](https://github.com/shyama-odedra/DSA_Practice/tree/main/3591-check-if-any-element-has-prime-frequency/) | Easy |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/shyama-odedra/DSA_Practice/tree/main/3720-lexicographically-smallest-permutation-greater-than-target/) | Medium |
@@ -564,6 +566,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/shyama-odedra/DSA_Practice/tree/main/1700-number-of-students-unable-to-eat-lunch/) | Easy |
 | [1793-maximum-score-of-a-good-subarray](https://github.com/shyama-odedra/DSA_Practice/tree/main/1793-maximum-score-of-a-good-subarray/) | Hard |
 | [2390-removing-stars-from-a-string](https://github.com/shyama-odedra/DSA_Practice/tree/main/2390-removing-stars-from-a-string/) | Medium |
+| [3542-minimum-operations-to-convert-all-elements-to-zero](https://github.com/shyama-odedra/DSA_Practice/tree/main/3542-minimum-operations-to-convert-all-elements-to-zero/) | Medium |
 ## Design
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -788,6 +791,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/shyama-odedra/DSA_Practice/tree/main/1081-smallest-subsequence-of-distinct-characters/) | Medium |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/shyama-odedra/DSA_Practice/tree/main/1475-final-prices-with-a-special-discount-in-a-shop/) | Easy |
 | [1793-maximum-score-of-a-good-subarray](https://github.com/shyama-odedra/DSA_Practice/tree/main/1793-maximum-score-of-a-good-subarray/) | Hard |
+| [3542-minimum-operations-to-convert-all-elements-to-zero](https://github.com/shyama-odedra/DSA_Practice/tree/main/3542-minimum-operations-to-convert-all-elements-to-zero/) | Medium |
 ## Combinatorics
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -829,6 +833,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/shyama-odedra/DSA_Practice/tree/main/3016-minimum-number-of-pushes-to-type-word-ii/) | Medium |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/shyama-odedra/DSA_Practice/tree/main/3302-find-the-lexicographically-smallest-valid-sequence/) | Medium |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/shyama-odedra/DSA_Practice/tree/main/3348-smallest-divisible-digit-product-ii/) | Hard |
+| [3542-minimum-operations-to-convert-all-elements-to-zero](https://github.com/shyama-odedra/DSA_Practice/tree/main/3542-minimum-operations-to-convert-all-elements-to-zero/) | Medium |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/shyama-odedra/DSA_Practice/tree/main/3720-lexicographically-smallest-permutation-greater-than-target/) | Medium |
 ## Prefix Sum
 | Problem Name | Difficulty |
