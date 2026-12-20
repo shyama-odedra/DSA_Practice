@@ -125,6 +125,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/shyama-odedra/DSA_Practice/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/shyama-odedra/DSA_Practice/tree/main/2091-removing-minimum-and-maximum-from-array/) | Medium |
 | [2094-finding-3-digit-even-numbers](https://github.com/shyama-odedra/DSA_Practice/tree/main/2094-finding-3-digit-even-numbers/) | Easy |
+| [2104-sum-of-subarray-ranges](https://github.com/shyama-odedra/DSA_Practice/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [2141-maximum-running-time-of-n-computers](https://github.com/shyama-odedra/DSA_Practice/tree/main/2141-maximum-running-time-of-n-computers/) | Hard |
 | [2187-minimum-time-to-complete-trips](https://github.com/shyama-odedra/DSA_Practice/tree/main/2187-minimum-time-to-complete-trips/) | Medium |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/shyama-odedra/DSA_Practice/tree/main/2213-longest-substring-of-one-repeating-character/) | Hard |
@@ -565,6 +566,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/shyama-odedra/DSA_Practice/tree/main/1475-final-prices-with-a-special-discount-in-a-shop/) | Easy |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/shyama-odedra/DSA_Practice/tree/main/1700-number-of-students-unable-to-eat-lunch/) | Easy |
 | [1793-maximum-score-of-a-good-subarray](https://github.com/shyama-odedra/DSA_Practice/tree/main/1793-maximum-score-of-a-good-subarray/) | Hard |
+| [2104-sum-of-subarray-ranges](https://github.com/shyama-odedra/DSA_Practice/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [2390-removing-stars-from-a-string](https://github.com/shyama-odedra/DSA_Practice/tree/main/2390-removing-stars-from-a-string/) | Medium |
 | [3542-minimum-operations-to-convert-all-elements-to-zero](https://github.com/shyama-odedra/DSA_Practice/tree/main/3542-minimum-operations-to-convert-all-elements-to-zero/) | Medium |
 ## Design
@@ -791,6 +793,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/shyama-odedra/DSA_Practice/tree/main/1081-smallest-subsequence-of-distinct-characters/) | Medium |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/shyama-odedra/DSA_Practice/tree/main/1475-final-prices-with-a-special-discount-in-a-shop/) | Easy |
 | [1793-maximum-score-of-a-good-subarray](https://github.com/shyama-odedra/DSA_Practice/tree/main/1793-maximum-score-of-a-good-subarray/) | Hard |
+| [2104-sum-of-subarray-ranges](https://github.com/shyama-odedra/DSA_Practice/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [3542-minimum-operations-to-convert-all-elements-to-zero](https://github.com/shyama-odedra/DSA_Practice/tree/main/3542-minimum-operations-to-convert-all-elements-to-zero/) | Medium |
 ## Combinatorics
 | Problem Name | Difficulty |
