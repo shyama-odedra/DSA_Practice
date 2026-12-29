@@ -134,6 +134,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2225-find-players-with-zero-or-one-losses](https://github.com/shyama-odedra/DSA_Practice/tree/main/2225-find-players-with-zero-or-one-losses/) | Medium |
 | [2226-maximum-candies-allocated-to-k-children](https://github.com/shyama-odedra/DSA_Practice/tree/main/2226-maximum-candies-allocated-to-k-children/) | Medium |
 | [2256-minimum-average-difference](https://github.com/shyama-odedra/DSA_Practice/tree/main/2256-minimum-average-difference/) | Medium |
+| [2275-largest-combination-with-bitwise-and-greater-than-zero](https://github.com/shyama-odedra/DSA_Practice/tree/main/2275-largest-combination-with-bitwise-and-greater-than-zero/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/shyama-odedra/DSA_Practice/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/shyama-odedra/DSA_Practice/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2433-find-the-original-array-of-prefix-xor](https://github.com/shyama-odedra/DSA_Practice/tree/main/2433-find-the-original-array-of-prefix-xor/) | Medium |
@@ -220,6 +221,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2094-finding-3-digit-even-numbers](https://github.com/shyama-odedra/DSA_Practice/tree/main/2094-finding-3-digit-even-numbers/) | Easy |
 | [2225-find-players-with-zero-or-one-losses](https://github.com/shyama-odedra/DSA_Practice/tree/main/2225-find-players-with-zero-or-one-losses/) | Medium |
 | [2262-total-appeal-of-a-string](https://github.com/shyama-odedra/DSA_Practice/tree/main/2262-total-appeal-of-a-string/) | Hard |
+| [2275-largest-combination-with-bitwise-and-greater-than-zero](https://github.com/shyama-odedra/DSA_Practice/tree/main/2275-largest-combination-with-bitwise-and-greater-than-zero/) | Medium |
 | [2283-check-if-number-has-equal-digit-count-and-digit-value](https://github.com/shyama-odedra/DSA_Practice/tree/main/2283-check-if-number-has-equal-digit-count-and-digit-value/) | Easy |
 | [2295-replace-elements-in-an-array](https://github.com/shyama-odedra/DSA_Practice/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/shyama-odedra/DSA_Practice/tree/main/2301-match-substring-after-replacement/) | Hard |
@@ -277,6 +279,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1318-minimum-flips-to-make-a-or-b-equal-to-c](https://github.com/shyama-odedra/DSA_Practice/tree/main/1318-minimum-flips-to-make-a-or-b-equal-to-c/) | Medium |
 | [1386-cinema-seat-allocation](https://github.com/shyama-odedra/DSA_Practice/tree/main/1386-cinema-seat-allocation/) | Medium |
 | [1442-count-triplets-that-can-form-two-arrays-of-equal-xor](https://github.com/shyama-odedra/DSA_Practice/tree/main/1442-count-triplets-that-can-form-two-arrays-of-equal-xor/) | Medium |
+| [2275-largest-combination-with-bitwise-and-greater-than-zero](https://github.com/shyama-odedra/DSA_Practice/tree/main/2275-largest-combination-with-bitwise-and-greater-than-zero/) | Medium |
 | [2433-find-the-original-array-of-prefix-xor](https://github.com/shyama-odedra/DSA_Practice/tree/main/2433-find-the-original-array-of-prefix-xor/) | Medium |
 | [2980-check-if-bitwise-or-has-trailing-zeros](https://github.com/shyama-odedra/DSA_Practice/tree/main/2980-check-if-bitwise-or-has-trailing-zeros/) | Easy |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/shyama-odedra/DSA_Practice/tree/main/3116-kth-smallest-amount-with-single-denomination-combination/) | Hard |
@@ -981,6 +984,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/shyama-odedra/DSA_Practice/tree/main/2006-count-number-of-pairs-with-absolute-difference-k/) | Easy |
 | [2029-stone-game-ix](https://github.com/shyama-odedra/DSA_Practice/tree/main/2029-stone-game-ix/) | Medium |
 | [2225-find-players-with-zero-or-one-losses](https://github.com/shyama-odedra/DSA_Practice/tree/main/2225-find-players-with-zero-or-one-losses/) | Medium |
+| [2275-largest-combination-with-bitwise-and-greater-than-zero](https://github.com/shyama-odedra/DSA_Practice/tree/main/2275-largest-combination-with-bitwise-and-greater-than-zero/) | Medium |
 | [2283-check-if-number-has-equal-digit-count-and-digit-value](https://github.com/shyama-odedra/DSA_Practice/tree/main/2283-check-if-number-has-equal-digit-count-and-digit-value/) | Easy |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/shyama-odedra/DSA_Practice/tree/main/3016-minimum-number-of-pushes-to-type-word-ii/) | Medium |
 | [3312-sorted-gcd-pair-queries](https://github.com/shyama-odedra/DSA_Practice/tree/main/3312-sorted-gcd-pair-queries/) | Hard |
