@@ -272,6 +272,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0231-power-of-two](https://github.com/shyama-odedra/DSA_Practice/tree/main/0231-power-of-two/) | Easy |
 | [0268-missing-number](https://github.com/shyama-odedra/DSA_Practice/tree/main/0268-missing-number/) | Easy |
 | [0338-counting-bits](https://github.com/shyama-odedra/DSA_Practice/tree/main/0338-counting-bits/) | Easy |
+| [0342-power-of-four](https://github.com/shyama-odedra/DSA_Practice/tree/main/0342-power-of-four/) | Easy |
 | [0526-beautiful-arrangement](https://github.com/shyama-odedra/DSA_Practice/tree/main/0526-beautiful-arrangement/) | Medium |
 | [0672-bulb-switcher-ii](https://github.com/shyama-odedra/DSA_Practice/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0868-binary-gap](https://github.com/shyama-odedra/DSA_Practice/tree/main/0868-binary-gap/) | Easy |
@@ -698,6 +699,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0268-missing-number](https://github.com/shyama-odedra/DSA_Practice/tree/main/0268-missing-number/) | Easy |
 | [0292-nim-game](https://github.com/shyama-odedra/DSA_Practice/tree/main/0292-nim-game/) | Easy |
 | [0319-bulb-switcher](https://github.com/shyama-odedra/DSA_Practice/tree/main/0319-bulb-switcher/) | Medium |
+| [0342-power-of-four](https://github.com/shyama-odedra/DSA_Practice/tree/main/0342-power-of-four/) | Easy |
 | [0412-fizz-buzz](https://github.com/shyama-odedra/DSA_Practice/tree/main/0412-fizz-buzz/) | Easy |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/shyama-odedra/DSA_Practice/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/shyama-odedra/DSA_Practice/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
@@ -923,6 +925,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0206-reverse-linked-list](https://github.com/shyama-odedra/DSA_Practice/tree/main/0206-reverse-linked-list/) | Easy |
 | [0231-power-of-two](https://github.com/shyama-odedra/DSA_Practice/tree/main/0231-power-of-two/) | Easy |
 | [0241-different-ways-to-add-parentheses](https://github.com/shyama-odedra/DSA_Practice/tree/main/0241-different-ways-to-add-parentheses/) | Medium |
+| [0342-power-of-four](https://github.com/shyama-odedra/DSA_Practice/tree/main/0342-power-of-four/) | Easy |
 | [0394-decode-string](https://github.com/shyama-odedra/DSA_Practice/tree/main/0394-decode-string/) | Medium |
 | [0486-predict-the-winner](https://github.com/shyama-odedra/DSA_Practice/tree/main/0486-predict-the-winner/) | Medium |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/shyama-odedra/DSA_Practice/tree/main/1823-find-the-winner-of-the-circular-game/) | Medium |
